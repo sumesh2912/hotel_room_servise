@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+pydantic
+pymongo
+google-generativeai
+langchain
+langchain-core
+dotenv
