@@ -30,6 +30,7 @@ Tool Integration: Custom functions for menu search and order placement
 Setup Steps:
 
 1. Clone the Repository
+git clone https://github.com/sumesh2912/hotel_room_servise.git
 
 2. Create Virtual Environment
 python -m venv .venv
